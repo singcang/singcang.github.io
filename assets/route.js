@@ -3,7 +3,7 @@
 var canvas = document.getElementById("route"); if (!canvas) return;
 var gl = canvas.getContext("webgl2", { alpha: false, antialias: true, depth: false, powerPreference: "low-power" });
 if (!gl) return;
-var calm = matchMedia("(prefers-reduced-motion: reduce)"), still = canvas.hasAttribute("data-still"), N = 300, L = 40, K = 6, TAU = Math.PI * 2;
+var calm = matchMedia("(prefers-reduced-motion: reduce)"), still = canvas.hasAttribute("data-still"), more = window.routeMore || [], N = 300, L = 40, K = 6 + more.length, TAU = Math.PI * 2;
 var seed = 7; function rnd() { seed = (seed * 16807) % 2147483647; return (seed & 0xfffffff) / 0x10000000; }
 function hex(s) { var v = parseInt(s, 16); return [(v >> 16) / 255, (v >> 8 & 255) / 255, (v & 255) / 255]; }
 function mix(a, b, k) { return a.map(function (x, i) { return x + (b[i] - x) * k; }); }
@@ -13,12 +13,12 @@ var P = new Float32Array(N * L * K * 4), S = new Float32Array(L * K * 4);
 function put(k, l, i, p, w) { var o = ((k * L + l) * N + i) * 4; P[o] = p[0]; P[o + 1] = p[1]; P[o + 2] = p[2]; P[o + 3] = w === undefined ? 1 : w; }
 function style(k, l, c, w) { var o = (k * L + l) * 4; S[o] = c[0]; S[o + 1] = c[1]; S[o + 2] = c[2]; S[o + 3] = w; }
 function bezier(a, b, c, d, t) { var u = 1 - t; return [0, 1, 2].map(function (i) { return u * u * u * a[i] + 3 * u * u * t * b[i] + 3 * u * t * t * c[i] + t * t * t * d[i]; }); }
-function road(dense, eye) {
-var sum = [0], i, j, a, b, n = dense.length;
+function road(dense, eye, count) {
+var sum = [0], i, j, a, b, n = dense.length, m = count || N;
 for (i = 1; i < n; i++) { a = dense[i - 1].p; b = dense[i].p; j = Math.hypot(b[0] - a[0], b[1] - a[1], b[2] - a[2]); sum.push(sum[i - 1] + j / (5 + Math.hypot(a[0] - eye[0], a[1] - eye[1], a[2] - eye[2]))); }
 var out = [], s = 0;
-for (i = 0; i < N; i++) {
-var want = sum[n - 1] * i / (N - 1); while (s < n - 2 && sum[s + 1] < want) s++;
+for (i = 0; i < m; i++) {
+var want = sum[n - 1] * i / (m - 1); while (s < n - 2 && sum[s + 1] < want) s++;
 var f = (want - sum[s]) / Math.max(1e-6, sum[s + 1] - sum[s]); out.push({ p: mix(dense[s].p, dense[s + 1].p, f), n: mix(dense[s].n, dense[s + 1].n, f) });
 }
 return out;
@@ -101,6 +101,7 @@ for (var i = 0; i < N; i++) { var u = i / (N - 1), z = 12 - Math.pow(u, 2.2) * 3
 style(5, l, lamp(l), 0.02 + rnd() * 0.02);
 }
 })();
+more.forEach(function (m, i) { m.draw(6 + i, { N: N, L: L, TAU: TAU, put: put, style: style, road: road, along: along, lamp: lamp, hex: hex, rnd: rnd }); });
 var SKY = [
 { c: ["03152c", "0d4468", "ff9d5c", "ff8a4a", "041120"], sun: [-0.42, 0.0, -1], q: [0.10, 0.5, 15], k: 0, a: 1.3, v: 0.16 },
 { c: ["02191d", "064a4e", "1c9c93", "3fe0cc", "021417"], sun: [0.5, 0.05, -1], q: [0, 0.2, 7], k: 0, a: 1.25, v: 0.13 },
@@ -108,7 +109,7 @@ var SKY = [
 { c: ["0a3ea6", "126fd3", "8fdcff", "fff3cf", "0b4fae"], sun: [0.75, 0.62, -1], q: [0.85, 0, 5], k: 0.8, a: 0.8, v: 0.18 },
 { c: ["0f0730", "38177e", "b45cf0", "c57bff", "0c0526"], sun: [-0.3, 0.06, -1], q: [0.55, 0, 6], k: 0.05, a: 1.0, v: 0.5 },
 { c: ["02050f", "0a1a38", "2c4e86", "3a63a8", "02060f"], sun: [-0.25, -0.02, -1], q: [0, 1, 12], k: 0, a: 0.62, v: 0.14 }
-].map(function (s) { s.c = s.c.map(hex); var n = Math.hypot(s.sun[0], s.sun[1], s.sun[2]); s.sun = s.sun.map(function (x) { return x / n; }); return s; });
+].concat(more.map(function (m) { return m.sky; })).map(function (s) { s.c = s.c.map(hex); var n = Math.hypot(s.sun[0], s.sun[1], s.sun[2]); s.sun = s.sun.map(function (x) { return x / n; }); return s; });
 var CAM = [
 [[0, 1.75, 9.5], [1.2, 2.9, -8], 46, [0.03, -0.06], [3.2, 2.2, 17.5], [5.5, 2.9, -8], 52, [0.02, 0.40]],
 [[0, 8.2, 13], [0.8, 0, -7], 46, [0, 0.06], [0.6, 9.5, 14], [1.8, 0, -7], 58, [0, 0.05]],
@@ -116,7 +117,7 @@ var CAM = [
 [[0, 2.2, 13], [0, 5.4, -8], 48, [0, 0], [0, 2.4, 15], [0, 5.6, -8], 64, [0, 0]],
 [[0, 2.1, 13], [0, 3.9, -8], 46, [0, 0], [0, 2.4, 15], [0, 4.2, -8], 62, [0, 0]],
 [[0, 1.5, 9], [0, 2.0, -20], 46, [0, -0.22], [0, 1.7, 9], [0, 2.2, -20], 60, [0, -0.2]]
-];
+].concat(more.map(function (m) { return m.cam; }));
 function program(v, f) {
 var p = gl.createProgram(); [[gl.VERTEX_SHADER, v], [gl.FRAGMENT_SHADER, f]].forEach(function (x) {
 var s = gl.createShader(x[0]); gl.shaderSource(s, "#version 300 es\nprecision highp float;precision highp int;precision highp sampler2D;\n" + x[1]); gl.compileShader(s);
