@@ -11,7 +11,7 @@ Privacy: No account. Names and settings stay on the device
 First release: 16 December 2026
 Current version: 1.5, 28 December 2026
 App Store: https://apps.apple.com/app/id6847098731
-Developer: Binh Le, Jolly Detour Studio
+Developer: Jolly Detour Studio, one independent developer
 Contact: leebinh89@gmail.com
 
 In one sentence
