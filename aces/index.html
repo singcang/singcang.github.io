@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Acorn Aces: You are invited to a race!</title>
+<meta name="description" content="Acorn Aces is a free racing game for iPhone and iPad. Open this page there.">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="Acorn Aces: You are invited to a race!">
+<meta property="og:description" content="Tiny planes. Big races. With friends, wherever they are.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://zpicker.com/aces/card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<script>
+var code = (new URLSearchParams(location.search).get("c") || "").toUpperCase(); if (!/^[BCDFGHJKLMNPQRSTVWXZ]{5}$/.test(code)) code = "";
+document.write('<meta name="apple-itunes-app" content="app-id=6852004840' + (code ? ', app-argument=https://zpicker.com/aces/?c=' + code : '') + '">');
+</script>
+<style>
+:root{--ink:#5a3517;--paper:#fffbef;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:max(20px,env(safe-area-inset-top)) 18px max(20px,env(safe-area-inset-bottom));background:#f89c24 url(back.webp) center/cover fixed;color:var(--ink);font:700 17px/1.45 ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;text-align:center}
+main{width:min(460px,100%);display:grid;justify-items:center;gap:16px}
+.logo{width:min(330px,78vw);height:auto;filter:drop-shadow(0 6px 0 rgba(90,53,23,.28))}
+.card{width:100%;background:linear-gradient(#fffdf6,#fdeccd);border:4px solid var(--ink);border-bottom-width:9px;border-radius:30px;padding:22px 20px 20px;display:grid;gap:16px;justify-items:center}
+h1{margin:0;font-size:clamp(23px,6.4vw,29px);line-height:1.15;font-weight:900;text-wrap:balance}
+.label{margin:0 0 -8px;font-size:15px;color:#8a623b}
+.code{display:flex;gap:7px;direction:ltr}
+.code b{width:clamp(42px,12.4vw,54px);aspect-ratio:.88;display:grid;place-items:center;background:#ffe79a;border:3px solid var(--ink);border-radius:14px;font-size:clamp(27px,8vw,35px);font-weight:900}
+a.big{width:100%;padding:14px 18px;border:4px solid var(--ink);border-bottom-width:9px;border-radius:22px;color:#fff;text-decoration:none;font-size:21px;font-weight:900;text-shadow:0 2px 0 rgba(0,0,0,.22);-webkit-tap-highlight-color:transparent}
+a.big:active{transform:translateY(4px);border-bottom-width:5px;margin-bottom:4px}
+a:focus-visible{outline:4px solid #2b9fe3;outline-offset:3px}
+.go{background:linear-gradient(#8bd94f,#5ab536)} .get{background:linear-gradient(#5cc4f8,#2f9ee6)}
+p{margin:0;font-size:15.5px;font-weight:600}
+footer{font-size:13px;font-weight:700} footer a{color:var(--paper);text-shadow:0 1px 2px rgba(60,30,5,.75)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<img class="logo" src="logo.webp" width="660" height="413" alt="Acorn Aces">
+<div class="card">
+<h1 data-t="title">You are invited to a race!</h1>
+<p class="label" data-t="code" id="label">Room code</p>
+<div class="code" id="code"></div>
+<a class="big go" id="go" href="#" data-t="open">Open the Game</a>
+<a class="big get" id="get" href="https://apps.apple.com/app/id6852004840" data-t="get">Get it on the App Store</a>
+<p id="help" data-t="help">No game yet? It is free. Get it, then tap this link again. Or tap “Play Online” in the game, then “Enter a Code”, and type the five letters.</p>
+</div>
+<footer><a href="https://zpicker.com/cabin/acornaces/">Support</a> · <a href="https://zpicker.com/cabin/acornaces/privacy.html">Privacy</a></footer>
+</main>
+<script>
+var words = {"en":{"title":"You are invited to a race!","open":"Open the Game","get":"Get it on the App Store","help":"No game yet? It is free. Get it, then tap this link again. Or tap “Play Online” in the game, then “Enter a Code”, and type the five letters.","other":"Acorn Aces is a free racing game for iPhone and iPad. Open this page there.","free":"Tiny planes. Big races. With friends, wherever they are.","code":"Room code"},"de":{"title":"Du bist zu einem Rennen eingeladen!","open":"Spiel öffnen","get":"Im App Store laden","help":"Noch kein Spiel? Es ist kostenlos. Lade es und tipp dann noch einmal auf diesen Link. Oder tipp im Spiel auf „Online spielen“, dann auf „Code eingeben“ und gib die fünf Buchstaben ein.","other":"Acorn Aces ist ein kostenloses Rennspiel für iPhone und iPad. Öffne diese Seite dort.","free":"Kleine Flieger. Große Rennen. Mit Freunden, wo immer sie sind.","code":"Raumcode"},"es":{"title":"¡Te invitan a una carrera!","open":"Abrir el juego","get":"Consíguelo en el App Store","help":"¿Aún no tienes el juego? Es gratis. Descárgalo y vuelve a tocar este enlace. O toca «Jugar en línea» en el juego, luego «Tengo un código», y escribe las cinco letras.","other":"Acorn Aces es un juego de carreras gratuito para iPhone y iPad. Abre esta página allí.","free":"Aviones diminutos. Grandes carreras. Con amigos, estén donde estén.","code":"Código de la sala"},"fr":{"title":"Tu es invité à une course !","open":"Ouvrir le jeu","get":"Télécharger dans l’App Store","help":"Pas encore le jeu ? Il est gratuit. Télécharge-le, puis touche à nouveau ce lien. Ou touche « Jouer en ligne » dans le jeu, puis « Entrer un code », et tape les cinq lettres.","other":"Acorn Aces est un jeu de course gratuit pour iPhone et iPad. Ouvre cette page là-bas.","free":"Petits avions. Grandes courses. Avec tes amis, où qu’ils soient.","code":"Code du salon"},"id":{"title":"Kamu diundang balapan!","open":"Buka Game","get":"Dapatkan di App Store","help":"Belum punya gamenya? Gratis. Unduh dulu, lalu ketuk tautan ini lagi. Atau ketuk “Main Online” di dalam game, lalu “Masukkan Kode”, dan ketik lima hurufnya.","other":"Acorn Aces adalah game balap gratis untuk iPhone dan iPad. Buka halaman ini di sana.","free":"Pesawat mungil. Balapan seru. Bersama teman, di mana pun mereka.","code":"Kode ruang"},"it":{"title":"Hai un invito a una gara!","open":"Apri il gioco","get":"Scarica da App Store","help":"Non hai ancora il gioco? È gratis. Scaricalo, poi tocca di nuovo questo link. Oppure tocca “Gioca online” nel gioco, poi “Inserisci codice”, e scrivi le cinque lettere.","other":"Acorn Aces è un gioco di corse gratuito per iPhone e iPad. Apri questa pagina lì.","free":"Piccoli aerei. Grandi gare. Con gli amici, ovunque siano.","code":"Codice della stanza"},"ja":{"title":"レースのおさそいです！","open":"ゲームをひらく","get":"App Storeで手に入れる","help":"まだゲームがない？無料だよ。入れてから、このリンクをもう一度タップしてね。ゲームの「オンラインで遊ぶ」→「コードを入れる」で5文字を入れてもOK。","other":"Acorn Acesは、iPhoneとiPadの無料レースゲームです。このページをiPhoneかiPadでひらいてね。","free":"ちっちゃなひこうき、でっかいレース。どこにいる友だちとも遊べるよ。","code":"部屋のコード"},"ko":{"title":"레이스에 초대받았어요!","open":"게임 열기","get":"App Store에서 받기","help":"아직 게임이 없나요? 무료예요. 받은 다음 이 링크를 다시 누르세요. 게임에서 ‘온라인 플레이’, ‘코드 입력’을 차례로 누르고 다섯 글자를 입력해도 돼요.","other":"Acorn Aces는 iPhone과 iPad용 무료 레이싱 게임이에요. 이 페이지를 그 기기에서 여세요.","free":"작은 비행기, 큰 레이스. 어디에 있든 친구와 함께.","code":"방 코드"},"nl":{"title":"Je bent uitgenodigd voor een race!","open":"Spel openen","get":"Download in de App Store","help":"Nog geen spel? Het is gratis. Download het en tik dan nog eens op deze link. Of tik in het spel op ‘Online spelen’, dan op ‘Code invoeren’ en tik de vijf letters in.","other":"Acorn Aces is een gratis racespel voor iPhone en iPad. Open deze pagina daar.","free":"Kleine vliegtuigjes. Grote races. Met vrienden, waar ze ook zijn.","code":"Kamercode"},"pl":{"title":"Masz zaproszenie na wyścig!","open":"Otwórz grę","get":"Pobierz z App Store","help":"Nie masz jeszcze gry? Jest darmowa. Pobierz ją i dotknij tego linku jeszcze raz. Albo w grze wybierz „Graj online”, potem „Wpisz kod” i wpisz pięć liter.","other":"Acorn Aces to darmowa gra wyścigowa na iPhone’a i iPada. Otwórz tę stronę tam.","free":"Małe samoloty. Wielkie wyścigi. Z przyjaciółmi, gdziekolwiek są.","code":"Kod pokoju"},"pt-BR":{"title":"Você foi chamado para uma corrida!","open":"Abrir o jogo","get":"Baixar na App Store","help":"Ainda não tem o jogo? É grátis. Baixe e toque neste link de novo. Ou toque em “Jogar online” no jogo, depois em “Digitar código”, e digite as cinco letras.","other":"Acorn Aces é um jogo de corrida grátis para iPhone e iPad. Abra esta página lá.","free":"Aviõezinhos. Grandes corridas. Com amigos, onde quer que estejam.","code":"Código da sala"},"ru":{"title":"Тебя зовут на гонку!","open":"Открыть игру","get":"Загрузить в App Store","help":"Ещё нет игры? Она бесплатная. Загрузи её и нажми на эту ссылку ещё раз. Или нажми в игре «Играть онлайн», затем «Ввести код» и введи пять букв.","other":"Acorn Aces — бесплатная гонка для iPhone и iPad. Открой эту страницу там.","free":"Маленькие самолёты. Большие гонки. С друзьями, где бы они ни были.","code":"Код комнаты"},"th":{"title":"มีคนชวนคุณมาแข่ง!","open":"เปิดเกม","get":"ดาวน์โหลดบน App Store","help":"ยังไม่มีเกมเหรอ? เล่นฟรีนะ ดาวน์โหลดแล้วแตะลิงก์นี้อีกครั้ง หรือแตะ “เล่นออนไลน์” ในเกม แล้วแตะ “ใส่รหัส” จากนั้นพิมพ์ตัวอักษรห้าตัว","other":"Acorn Aces เป็นเกมแข่งฟรีสำหรับ iPhone และ iPad เปิดหน้านี้บนเครื่องนั้นได้เลย","free":"เครื่องบินจิ๋ว การแข่งขันยิ่งใหญ่ เล่นกับเพื่อนได้ไม่ว่าอยู่ที่ไหน","code":"รหัสห้อง"},"tr":{"title":"Bir yarışa davetlisin!","open":"Oyunu Aç","get":"App Store’dan indir","help":"Oyun henüz yok mu? Ücretsiz. İndir, sonra bu bağlantıya yeniden dokun. Ya da oyunda “Çevrimiçi Oyna”, ardından “Kod Gir” seçeneğine dokunup beş harfi yaz.","other":"Acorn Aces, iPhone ve iPad için ücretsiz bir yarış oyunu. Bu sayfayı orada aç.","free":"Minik uçaklar. Büyük yarışlar. Nerede olurlarsa olsunlar, arkadaşlarla.","code":"Oda kodu"},"zh-Hans":{"title":"有人邀请你来比赛！","open":"打开游戏","get":"在 App Store 下载","help":"还没有游戏？免费的。下载后再点一次这个链接；也可以在游戏里点“联机对战”，再点“输入房间码”，输入五个字母。","other":"Acorn Aces 是 iPhone 和 iPad 上的免费竞速游戏。请在这些设备上打开本页。","free":"小小飞机，大大比赛。朋友在哪儿都能一起玩。","code":"房间码"},"zh-Hant":{"title":"有人邀請你來比賽！","open":"打開遊戲","get":"在 App Store 下載","help":"還沒有遊戲？免費的。下載後再點一次這個連結；也可以在遊戲裡點「連線對戰」，再點「輸入代碼」，輸入五個字母。","other":"Acorn Aces 是 iPhone 和 iPad 上的免費競速遊戲。請在這些裝置上打開本頁。","free":"小小飛機，大大比賽。朋友在哪裡都能一起玩。","code":"房間代碼"}};
+function pick() {
+  var all = navigator.languages || [navigator.language || "en"];
+  for (var i = 0; i < all.length; i++) {
+    var l = all[i]; if (/^zh/i.test(l)) return /hant|tw|hk|mo/i.test(l) ? "zh-Hant" : "zh-Hans"; if (/^pt/i.test(l)) return "pt-BR"; if (/^in\b/i.test(l)) return "id";
+    l = l.split("-")[0].toLowerCase(); if (words[l]) return l;
+  }
+  return "en";
+}
+var l = pick(), w = words[l], $ = function (i) { return document.getElementById(i); };
+document.documentElement.lang = l;
+document.querySelectorAll("[data-t]").forEach(function (e) { e.textContent = w[e.dataset.t]; });
+// An iPad says that it is a Mac
+var apple = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Mac/.test(navigator.platform) && navigator.maxTouchPoints > 1);
+if (code) {
+  code.split("").forEach(function (c) { var b = document.createElement("b"); b.textContent = c; $("code").appendChild(b); });
+  $("code").setAttribute("role", "img"); $("code").setAttribute("aria-label", code.split("").join(" "));
+  $("go").href = "acornaces://join/" + code; document.title = "Acorn Aces: " + code;
+} else { $("label").hidden = $("code").hidden = $("go").hidden = true; document.querySelector("h1").textContent = "Acorn Aces"; $("help").textContent = w.free; }
+if (!apple) { $("go").hidden = true; $("help").textContent = w.other; }
+</script>
+</body>
+</html>

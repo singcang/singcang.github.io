@@ -1,0 +1,20 @@
+{
+ "applinks": {
+  "details": [
+   {
+    "appIDs": [
+     "Y82JQ8YXLF.com.binhle.acornaces"
+    ],
+    "components": [
+     {
+      "/": "/aces/*",
+      "?": {
+       "c": "?????"
+      },
+      "comment": "Invitations to a room of Acorn Aces"
+     }
+    ]
+   }
+  ]
+ }
+}
