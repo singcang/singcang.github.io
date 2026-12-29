@@ -1,0 +1,34 @@
+Cabin: press kit
+https://zpicker.com/press/#cabin
+
+On the App Store as: Cabin: Car Browser
+What it is: Turn-by-turn navigation, and a web browser for the parked car
+Devices: iPhone with iOS 18 or later, Apple Watch with watchOS 10 or later
+Price: Free. Navigation has no limit. Premium adds unlimited browsing time and an ad and tracker blocker, as a subscription or a single purchase
+Languages: 16
+Privacy: No account, no ads, no analytics
+First release: 14 December 2026
+Current version: 1.3.1, 27 December 2026
+App Store: https://apps.apple.com/app/id6845878263
+Developer: Binh Le, Jolly Detour Studio
+Contact: leebinh89@gmail.com
+
+In one sentence
+Cabin is a free navigation app for iPhone and Apple Watch that shows the next turn in large letters, counts live traffic and finds coffee, fuel or a charger along the way.
+
+In one paragraph
+Cabin brings Apple Maps directions into a screen you can read at a glance: one large banner for the next turn, a voice, and a list of what comes after it. It compares up to three routes, offers a faster one when traffic changes, and adds stops in the order you pass them. The next turn also appears on Apple Watch, with a tap on the wrist, on the Lock Screen and in the Dynamic Island. Once the car is parked, Cabin becomes a web browser with large controls that can fill a TV or a car display with screen mirroring. Navigation is free, there is no account, and destinations stay on the iPhone.
+
+Use
+You may use everything on this page in articles, reviews, posts and videos, free of charge and without asking. You may also film our apps and earn money with your videos.
+
+Pictures
+cabin-01.jpg  Directions with a large banner for the next turn
+cabin-02.jpg  Up to three routes to compare
+cabin-03.jpg  A faster route that saves seven minutes
+cabin-04.jpg  Fuel along the route, in the order you pass it
+cabin-05.jpg  Search, Home, Work and places nearby
+cabin-06.jpg  The list of turns
+cabin-07.jpg  The next turn on the Lock Screen
+cabin-08.jpg  The browser for the parked car
+cabin-09.jpg  Directions in landscape

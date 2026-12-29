@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://singcang.github.io/sitemap.xml
-Sitemap: https://singcang.github.io/sitemap.txt
+Sitemap: https://zpicker.com/sitemap.xml
+Sitemap: https://zpicker.com/sitemap.txt
