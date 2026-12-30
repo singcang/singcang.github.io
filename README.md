@@ -1,5 +1,7 @@
-# singcang.github.io
+# zpicker.com
 
-Root of the website for the iOS apps by Binh Le. It holds `app-ads.txt`
-(authorized ad sellers, [IAB spec](https://iabtechlab.com/ads-txt/)) for apps that show Google AdMob ads, currently
-Gunstorm: Co-op Run & Gun. App pages live in the `cabin` repository: https://singcang.github.io/cabin/
+The finished pages of [Jolly Detour Studio](https://zpicker.com), an independent studio for iPhone, iPad, Apple Watch and the TV.
+
+A program writes and publishes them, also by itself when a new version of an app is on the App Store. Whatever is changed here by hand is lost the next time. The pages under /cabin/ are in the repository [cabin](https://github.com/singcang/cabin).
+
+Questions: press@zpicker.com
