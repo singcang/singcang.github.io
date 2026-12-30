@@ -3,35 +3,41 @@ https://zpicker.com/press/#acorn-aces
 
 On the App Store as: Acorn Aces: Tiny Plane Racing
 What it is: 3D racing game with tiny planes
-Players: One, against seven computer pilots
+Players: 1 to 8 online, or one against seven computer pilots
+Online: Quick Match, or a room with a code of five letters. Race, Last Wing Flying, Acorn Rush and Team Rush
 Devices: iPhone and iPad with iOS or iPadOS 17 or later, game controllers and keyboards
-Internet: Not needed to play
+Internet: Only for online races and the World Top 20, everything else runs offline
 Price: Free. After some races an ad comes up, a single purchase removes all ads
 Languages: 16
-Privacy: No account
+Privacy: No account needed, no chat. Game Center only for those who want a name of their own and a place in the World Top 20
 First release: 26 December 2026
-Current version: 1.2, 29 December 2026
+Current version: 1.3, 29 December 2026
 App Store: https://apps.apple.com/app/id6852004840
 Developer: Jolly Detour Studio, one independent developer
 Contact: press@zpicker.com
 
 In one sentence
-Acorn Aces is a free 3D racing game for iPhone and iPad in which eight small animals race an acorn, a teapot or a sardine tin through the back garden.
+Acorn Aces is a free 3D racing game for iPhone and iPad in which eight small animals race an acorn, a teapot or a sardine tin through the back garden, on your own or online with friends.
 
 In one paragraph
-Somewhere between the tulips and the watering can, the smallest air race in the world is about to start. Players climb into a plane made from an acorn, a pencil, a teapot or a sardine tin, drift around the parasols, dive through a flower pot and send a dandelion dart after anyone who flies ahead. There are eight pilots with a perk and an ace move each, four worlds with eight courses, and a tour of 28 stages with four bosses. Planes, pilots and paint are earned by racing and never sold for money. The game runs on a 3D engine written for it, works offline and needs no account.
+Somewhere between the tulips and the watering can, the smallest air race in the world is about to start. Players climb into a plane made from an acorn, a pencil, a teapot or a sardine tin, drift around the parasols, dive through a flower pot and send a dandelion dart after anyone who flies ahead. There are eight pilots with a perk and an ace move each, four worlds with eight courses, and a tour of 28 stages with four bosses. Online, up to eight people fly one race, wherever they are: one of them opens a room and sends the others a code of five letters, or Quick Match brings together whoever is there. Computer pilots take the empty seats, there is no chat, and every course has its World Top 20. Planes, pilots and paint are earned by racing and never sold for money. The game runs on a 3D engine written for it and needs no account. Without internet, everything works except online races and the World Top 20.
 
 Use
 You may use everything on this page in articles, reviews, posts and videos, free of charge and without asking. You may also film our apps and earn money with your videos.
 
 Pictures
-acorn-aces-01.jpg  A perfect start in Dewdrop Garden
-acorn-aces-02.jpg  Through the rings of the garden hose
-acorn-aces-03.jpg  Toybox Town, and Ollie’s Big Splash
-acorn-aces-04.jpg  Low over the water of Sandcastle Cove
-acorn-aces-05.jpg  Past the parasols at sunset
-acorn-aces-06.jpg  Firefly Camp at night
-acorn-aces-07.jpg  King Pinch, one of the four bosses
-acorn-aces-08.jpg  Boss Chase between buoys and pool toys
-acorn-aces-09.jpg  Hazel in the hangar
-acorn-aces-10.jpg  First across the line
+acorn-aces-01.jpg  An online race with friends, just after the start
+acorn-aces-02.jpg  A room for friends, with a code of five letters
+acorn-aces-03.jpg  A perfect start in Dewdrop Garden
+acorn-aces-04.jpg  Through the rings of the garden hose
+acorn-aces-05.jpg  Toybox Town, and Ollie’s Big Splash
+acorn-aces-06.jpg  Low over the water of Sandcastle Cove
+acorn-aces-07.jpg  Past the parasols at sunset
+acorn-aces-08.jpg  Firefly Camp at night
+acorn-aces-09.jpg  King Pinch, one of the four bosses
+acorn-aces-10.jpg  Boss Chase between buoys and pool toys
+acorn-aces-11.jpg  Hazel in the hangar
+acorn-aces-12.jpg  First across the line
+acorn-aces-13.jpg  An online race at sunset, everybody under a name
+acorn-aces-14.jpg  World Top 20 of a course, here with example names
+acorn-aces-15.jpg  Quick Match, a room of your own, or the code of a friend
