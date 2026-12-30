@@ -1,13 +1,16 @@
 Storm Squad: press kit
 https://zpicker.com/press/#storm-squad
 
+On the App Store as: Storm Squad: 4 Player Co-op
 What it is: Side-scrolling co-op action game
 Players: 1 to 4 side by side: the battle is on the TV, every iPhone is a controller
-Devices: iPhone and iPad. TV with AirPlay, Apple TV or an HDMI adapter
+Devices: iPhone and iPad with iOS or iPadOS 16 or later, and a TV with AirPlay, Apple TV or an HDMI adapter
 Content: 7 stages, 14 weapons, 4 commandos with 11 outfits
 Price: Free with ads. Outfits and No Ads are optional purchases
 Languages: English and Vietnamese
-Release: Coming soon to the App Store
+First release: 29 December 2026
+Current version: 1.0, 29 December 2026
+App Store: https://apps.apple.com/app/id6848021209
 Developer: Jolly Detour Studio, one independent developer
 Contact: press@zpicker.com
 
@@ -16,6 +19,9 @@ Storm Squad is a run and gun game for one to four friends in the same room: the 
 
 In one paragraph
 Mirror an iPhone to the TV and the battle moves to the big screen, while the phone in your hand becomes a controller. Friends on the same Wi-Fi scan the code on the TV and jump in, up to four side by side. The squad fights through a jungle outpost, climbs a waterfall and storms the base core, and meets Rhino, Arachne-9 and the Omega Core on the way. Whoever goes down can be picked up again by a teammate, and a friend can share one of their lives. Without a TV, everything also plays on the iPhone or iPad itself.
+
+What was new
+1.0  29 December 2026  The battle moves to your TV, and your iPhones are the controllers
 
 Use
 You may use everything on this page in articles, reviews, posts and videos, free of charge and without asking. You may also film our apps and earn money with your videos.

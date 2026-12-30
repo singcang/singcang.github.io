@@ -6,10 +6,11 @@ Players: 1 to 4 on the same iPhone or iPad
 Devices: iPhone and iPad with iOS or iPadOS 16 or later
 Internet: Not needed, all games run offline
 Price: Free, with a few ads between games. A single purchase removes them
+Characters: 15 for everybody, and two superstars that are sold separately: G.O.A.T. and Nova
 Language: English. The App Store page is in 21 languages
 Privacy: No account. Names and settings stay on the device
 First release: 16 December 2026
-Current version: 1.5, 28 December 2026
+Current version: 1.6, 29 December 2026
 App Store: https://apps.apple.com/app/id6847098731
 Developer: Jolly Detour Studio, one independent developer
 Contact: press@zpicker.com
@@ -18,12 +19,25 @@ In one sentence
 Mochi Party is a free party game with 39 short mini games that two, three or four people play at the same time on one iPhone or iPad, without internet.
 
 In one paragraph
-Put an iPhone or iPad on the table, take a corner each, and play: dodge a fire-breathing dinosaur, push your friends off the ice, pass a bomb before it goes off or paint the floor in your color. Every mini game takes about a minute and its rules fit in one or two sentences, so children, parents and grandparents can join in. Computer players fill the empty seats. In a tournament, the first to 3, 5 or 7 stars wins. The game changes with the seasons: Christmas games in December, a lion dance, lucky pots and a tug of war for the Lunar New Year.
+Put an iPhone or iPad on the table, take a corner each, and play: dodge a fire-breathing dinosaur, push your friends off the ice, pass a bomb before it goes off or paint the floor in your color. Every mini game takes about a minute and its rules fit in one or two sentences, so children, parents and grandparents can join in. Computer players fill the empty seats. In a tournament, the first to 3, 5 or 7 stars wins. Fifteen characters come with the game. Two superstars are sold separately and change nothing but the looks: G.O.A.T. with golden horns and a royal cape, and Nova, a pop star from outer space. The game changes with the seasons: Christmas games in December, a lion dance, lucky pots and a tug of war for the Lunar New Year.
+
+What was new
+1.6  29 December 2026  Two superstars step on stage: G.O.A.T. and Nova
+1.5  28 December 2026  Seven new games and three new characters, 39 games in all
+1.4  27 December 2026  A lion dance, lucky pots and a tug of war for the Lunar New Year
+1.3  24 December 2026  Five Christmas games and six more new ones, 29 in all
+1.2.1  23 December 2026  Small repairs
+1.2  22 December 2026  Smoother play on devices with less memory
+1.1.2  22 December 2026  A crash on some iPads is gone
+1.1.1  17 December 2026  New pictures on the App Store
+1.1  16 December 2026  Crowns, ducks and a dinosaur: three new games, 18 in all
+1.0  16 December 2026  The first 15 mini games, for up to four players around one screen
 
 Use
 You may use everything on this page in articles, reviews, posts and videos, free of charge and without asking. You may also film our apps and earn money with your videos.
 
 Pictures
+mochi-party-16.jpg  The superstars G.O.A.T. and Nova
 mochi-party-01.jpg  Rex Run
 mochi-party-02.jpg  Paint Splash
 mochi-party-03.jpg  Lion Leap
