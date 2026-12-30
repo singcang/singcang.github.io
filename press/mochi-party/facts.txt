@@ -7,7 +7,7 @@ Devices: iPhone and iPad with iOS or iPadOS 16 or later
 Internet: Not needed, all games run offline
 Price: Free, with a few ads between games. A single purchase removes them
 Characters: 15 for everybody, and two superstars that are sold separately: G.O.A.T. and Nova
-Language: English. The App Store page is in 21 languages
+Language: English. The App Store page is in 20 languages
 Privacy: No account. Names and settings stay on the device
 First release: 16 December 2026
 Current version: 1.6, 29 December 2026
