@@ -11,7 +11,7 @@ Price: Free. After some races an ad comes up, a single purchase removes all ads
 Languages: 16
 Privacy: No account needed, no chat. Game Center only for those who want a name of their own and a place in the World Top 20
 First release: 26 December 2026
-Current version: 1.3, 29 December 2026
+Current version: 1.3.1, 31 December 2026
 App Store: https://apps.apple.com/app/id6852004840
 Developer: Jolly Detour Studio, one independent developer
 Contact: press@zpicker.com
@@ -23,6 +23,7 @@ In one paragraph
 Somewhere between the tulips and the watering can, the smallest air race in the world is about to start. Players climb into a plane made from an acorn, a pencil, a teapot or a sardine tin, drift around the parasols, dive through a flower pot and send a dandelion dart after anyone who flies ahead. There are eight pilots with a perk and an ace move each, four worlds with eight courses, and a tour of 28 stages with four bosses. Online, up to eight people fly one race, wherever they are: one of them opens a room and sends the others a code of five letters, or Quick Match brings together whoever is there. Computer pilots take the empty seats, there is no chat, and every course has its World Top 20. Planes, pilots and paint are earned by racing and never sold for money. The game runs on a 3D engine written for it and needs no account. Without internet, everything works except online races and the World Top 20.
 
 What was new
+1.3.1  31 December 2026  Smoother flying on iPhones with ProMotion, a sharper picture on fast iPhones and iPads
 1.3  29 December 2026  Online races with friends, a name of your own and a World Top 20
 1.2  29 December 2026  Ads help to keep the game free, and one purchase removes them for good
 1.1  27 December 2026  A new soundtrack
