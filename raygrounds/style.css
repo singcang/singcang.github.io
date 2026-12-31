@@ -1,0 +1,31 @@
+/* Raygrounds on the web: the page of the game with its help, and the privacy policy. Colours and font of the game. */
+@font-face{font-family:Exo;src:url(exo2.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Exo;src:url(exo2-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+:root{--back:#140a2e;--card:#22134a;--line:#3d2a75;--ink:#f6f2ff;--soft:#c3b7e6;--lime:#d4ff3a;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:16px;-webkit-text-size-adjust:100%}
+body{margin:0;background:radial-gradient(120% 64vh at 70% -9vh,#5a2fe0 0,#2a1466 45%,transparent 75%) no-repeat,var(--back);color:var(--ink);font:500 17px/1.55 Exo,ui-rounded,system-ui,sans-serif;overflow-wrap:break-word}
+header,main,footer{width:min(760px,100% - 36px);margin:0 auto}
+header{display:flex;gap:18px;align-items:center;padding:max(22px,env(safe-area-inset-top)) 0 0;font-weight:700}
+header a{color:var(--ink);text-decoration:none}
+header .home{display:flex;gap:12px;align-items:center;margin-inline-end:auto;font:italic 900 22px/1 Exo,sans-serif}
+header img{width:44px;height:44px;border-radius:10px}
+header [aria-current]{color:var(--lime)}
+h1{font:italic 900 clamp(34px,8.5vw,56px)/1.02 Exo,sans-serif;margin:44px 0 14px;text-wrap:balance}
+h2{font:italic 800 25px/1.2 Exo,sans-serif;margin:44px 0 10px;color:var(--lime)}
+p,ul,ol{margin:0 0 14px}
+ul,ol{padding-inline-start:24px} li{margin:0 0 7px}
+a{color:var(--lime);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--lime);outline-offset:4px;border-radius:6px}
+.lead{font-size:21px;line-height:1.45;color:var(--ink);max-width:34em}
+.soft{color:var(--soft)}
+.go{display:inline-block;margin:10px 0 12px;padding:15px 26px;border-radius:14px;background:var(--lime);color:#1a1033;font:italic 900 20px/1.2 Exo,sans-serif;text-decoration:none}
+.rows{display:grid;gap:12px;margin:26px 0 0;padding:0;list-style:none}
+.rows li{margin:0;padding:16px 18px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.rows b{display:block;font:italic 800 19px/1.3 Exo,sans-serif}
+details{border-top:1px solid var(--line);padding:14px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;font-size:18px}
+details>*:not(summary){margin-top:10px} details>*:last-child{margin-bottom:2px}
+footer{padding:46px 0 max(34px,env(safe-area-inset-bottom));font-size:14.5px;color:var(--soft)}
+@media (max-width:480px){header{gap:14px;font-size:15.5px}header .home{font-size:19px}}
