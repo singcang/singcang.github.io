@@ -10,7 +10,7 @@ Characters: 15 for everybody, and two superstars that are sold separately: G.O.A
 Privacy: No account. Names and settings stay on the device
 Languages: 34, switched with the globe in the settings
 First release: 16 December 2026
-Current version: 1.7, 31 December 2026
+Current version: 1.7.1, 2 January 2027
 App Store: https://apps.apple.com/app/id6847098731
 Developer: Jolly Detour Studio, one independent developer
 Contact: press@zpicker.com
@@ -22,6 +22,7 @@ In one paragraph
 Put an iPhone or iPad on the table, take a corner each, and play: dodge a fire-breathing dinosaur, push your friends off the ice, pass a bomb before it goes off or paint the floor in your color. Every mini game takes about a minute and its rules fit in one or two sentences, so children, parents and grandparents can join in. Computer players fill the empty seats. The menus, the rules and every cheer come in 34 languages. In a tournament, the first to 3, 5 or 7 stars wins. Fifteen characters come with the game. Two superstars are sold separately and change nothing but the looks: G.O.A.T. with golden horns and a royal cape, and Nova, a pop star from outer space. The game changes with the seasons: Christmas games in December, a lion dance, lucky pots and a tug of war for the Lunar New Year.
 
 What was new
+1.7.1  2 January 2027  The pause menu of a tournament works again after STAY
 1.7  31 December 2026  The whole game in 34 languages, from Arabic to Ukrainian
 1.6  29 December 2026  Two superstars step on stage: G.O.A.T. and Nova
 1.5  28 December 2026  Seven new games and three new characters, 39 games in all
